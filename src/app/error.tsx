@@ -20,7 +20,7 @@ export default function ErrorPage({
       <h1 className="text-3xl font-semibold tracking-tight">{t("errors.genericTitle")}</h1>
       <p className="text-muted-foreground">{t("errors.genericBody")}</p>
       {error.digest ? (
-        <p className="text-muted-foreground font-mono text-xs">
+        <p className="font-mono text-xs text-muted-foreground">
           {t("errors.reference", { digest: error.digest })}
         </p>
       ) : null}

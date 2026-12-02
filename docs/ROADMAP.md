@@ -19,7 +19,7 @@ release gates. **V1 gated** rows ship when their open decision is resolved.
 - Marketing landing (no invented content) + error/404 pages.
   **Gate**: clean install/build/test.
 
-## Slice 1 — Identity (next)
+## Slice 1 — Identity (core delivered; remaining items listed below)
 
 1. Better Auth: email/password, email verification, password reset, sessions, rate limit (DB storage), `nextCookies`.
 2. Drizzle schema for Better Auth (generated via `auth generate`, reviewed) + Kastoo user profile extension (account type, locale, timezone, status).
@@ -30,7 +30,11 @@ release gates. **V1 gated** rows ship when their open decision is resolved.
 7. Verification records + admin queues (talent approval with 18+ check, company verification with manual review), reason-coded decisions.
 8. Email delivery abstraction (Resend when key present; dev console transport clearly marked).
 9. 2FA (TOTP) for staff and enforced before sensitive org actions.
-   **Gate**: cross-tenant access denied; unverified company cannot recruit/contact; tests for each.
+   **Gate**: cross-tenant access denied; unverified company cannot recruit/contact; tests for each. ✅
+   **Delivered**: items 1–8 (see matrix). **Remaining before Slice 1 is closed**: 2FA enrollment UI and
+   owner/finance enforcement (IDN-08), reauthenticated owner transfer (IDN-06), session list/revoke and
+   preferences UI (IDN-11/12), password-reset and invitation-acceptance E2E tests, nonce-based CSP (FND-13),
+   dev seed (FND-14).
 
 ## Slice 2 — Discovery
 

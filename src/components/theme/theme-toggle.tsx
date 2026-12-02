@@ -53,7 +53,7 @@ export function ThemeToggle({
         apply(value);
         setChoice(value);
       }}
-      className="border-border inline-flex rounded-md border p-0.5"
+      className="inline-flex rounded-md border border-border p-0.5"
     >
       {items.map(({ value, label, Icon }) => (
         <ToggleGroup.Item
@@ -61,7 +61,7 @@ export function ThemeToggle({
           value={value}
           aria-label={label}
           title={label}
-          className="text-muted-foreground hover:text-foreground data-[state=on]:bg-muted data-[state=on]:text-foreground inline-flex size-7 items-center justify-center rounded-sm transition-colors [&_svg]:size-3.5"
+          className="inline-flex size-7 items-center justify-center rounded-sm text-muted-foreground transition-colors hover:text-foreground data-[state=on]:bg-muted data-[state=on]:text-foreground [&_svg]:size-3.5"
         >
           <Icon aria-hidden />
         </ToggleGroup.Item>

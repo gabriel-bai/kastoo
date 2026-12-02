@@ -15,7 +15,7 @@ export function Wordmark({ className }: { className?: string }) {
       <span aria-hidden>kastoo</span>
       <span
         aria-hidden
-        className="bg-accent ring-foreground ml-[0.06em] inline-block size-[0.3em] rounded-full ring-1"
+        className="ml-[0.06em] inline-block size-[0.3em] rounded-full bg-accent ring-1 ring-foreground"
       />
     </span>
   );

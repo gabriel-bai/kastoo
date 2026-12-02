@@ -16,7 +16,7 @@ export function LocaleSwitcher({
   const [pending, startTransition] = useTransition();
 
   return (
-    <label className="text-muted-foreground inline-flex items-center gap-2 text-sm">
+    <label className="inline-flex items-center gap-2 text-sm text-muted-foreground">
       <span className="sr-only">{labels.label}</span>
       <select
         value={current}
@@ -28,7 +28,7 @@ export function LocaleSwitcher({
             if (await setLocaleAction(next)) router.refresh();
           });
         }}
-        className="border-input bg-background text-foreground h-8 rounded-md border px-2 text-sm"
+        className="h-8 rounded-md border border-input bg-background px-2 text-sm text-foreground"
       >
         {LOCALES.map((locale) => (
           <option key={locale} value={locale}>

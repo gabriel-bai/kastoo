@@ -11,7 +11,7 @@ export default async function NotFound() {
       className="mx-auto flex max-w-xl flex-1 flex-col items-start justify-center gap-4 px-5 py-24"
     >
       <Wordmark className="text-xl" />
-      <p className="text-muted-foreground font-mono text-sm">404</p>
+      <p className="font-mono text-sm text-muted-foreground">404</p>
       <h1 className="text-3xl font-semibold tracking-tight">{t("errors.notFoundTitle")}</h1>
       <p className="text-muted-foreground">{t("errors.notFoundBody")}</p>
       <Link href="/" className={buttonVariants({ variant: "outline" })}>

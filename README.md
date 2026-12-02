@@ -23,6 +23,17 @@ pnpm db:migrate                 # uses DATABASE_URL_UNPOOLED ?? DATABASE_URL
 pnpm dev
 ```
 
+## First staff account
+
+Sign up normally, confirm the email, then grant a role from a machine with database access:
+
+```bash
+pnpm staff:grant you@example.com super_admin
+```
+
+In development and test, emails are not sent: they are captured in `email_deliveries.captured_body`
+(see ADR-0009). Set `RESEND_API_KEY` and `EMAIL_FROM` to send real email.
+
 ## Quality gates
 
 | Command                 | What                                                                |
