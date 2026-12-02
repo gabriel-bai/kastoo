@@ -1,0 +1,104 @@
+{
+  "common": {
+    "skipToContent": "Aller au contenu",
+    "brandName": "kastoo",
+    "betaBadge": "Bêta privée en préparation",
+    "loading": "Chargement…",
+    "retry": "Réessayer",
+    "backHome": "Retour à l'accueil"
+  },
+  "nav": {
+    "primary": "Navigation principale",
+    "brands": "Marques",
+    "talents": "Talents",
+    "howItWorks": "Comment ça marche",
+    "pricing": "Tarifs",
+    "signIn": "Se connecter",
+    "signUp": "Créer un compte"
+  },
+  "theme": {
+    "label": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "locale": {
+    "label": "Langue",
+    "fr": "Français",
+    "en": "English"
+  },
+  "landing": {
+    "metaTitle": "kastoo. — Les talents qui font vendre",
+    "metaDescription": "La marketplace B2B qui met en relation les marques et les animateurs professionnels de live shopping.",
+    "heroEyebrow": "Marketplace de live shopping",
+    "heroTitle": "Les talents qui font vendre.",
+    "heroLead": "Kastoo met en relation les marques avec des animateurs professionnels de live shopping : recrutement, contrat, planning, paiement et suivi de la performance, au même endroit.",
+    "ctaBrand": "Je recrute des talents",
+    "ctaTalent": "Je suis animateur·rice",
+    "loopTitle": "De la découverte au paiement",
+    "loopLead": "Un seul parcours, sans tableurs ni relances interminables.",
+    "loop": {
+      "discover": {
+        "title": "Découvrir",
+        "body": "Profils vérifiés avec vidéo de présentation, langues, spécialités et disponibilités."
+      },
+      "recruit": {
+        "title": "Recruter",
+        "body": "Invitation directe, annonce de mission ou suggestions, puis négociation structurée."
+      },
+      "contract": {
+        "title": "Contractualiser",
+        "body": "Conditions, droits et frais affichés avant tout engagement, versions immuables."
+      },
+      "deliver": {
+        "title": "Préparer et animer",
+        "body": "Brief, scripts, produits et planning partagés ; le live se déroule sur vos plateformes."
+      },
+      "pay": {
+        "title": "Valider et payer",
+        "body": "Heures validées, paiement via un prestataire de paiement régulé, avis mutuels."
+      }
+    },
+    "brandsTitle": "Pour les marques et agences",
+    "brandsBody": "Trouvez des animateurs qualifiés selon vos critères, gérez vos missions et vos collaborations en équipe, et suivez les résultats commerciaux de chaque live.",
+    "talentsTitle": "Pour les talents",
+    "talentsBody": "Pas besoin d'audience : ce sont tes compétences de vente et de présentation qui comptent. Crée ton profil, postule aux missions et sois payé·e une fois tes sessions validées.",
+    "platformsTitle": "Vos plateformes, pas les nôtres",
+    "platformsBody": "Kastoo n'est pas une plateforme de streaming. Les lives se déroulent sur les comptes de la marque ou du talent, sur la plateforme de votre choix. Les résultats peuvent être saisis ou importés pour chaque session.",
+    "trustTitle": "La confiance d'abord",
+    "trust": {
+      "verified": "Talents validés par notre équipe et entreprises vérifiées via les sources officielles françaises.",
+      "private": "Coordonnées, pièces d'identité et données commerciales détaillées ne sont jamais publiques.",
+      "transparent": "Frais affichés avant engagement, des deux côtés."
+    },
+    "pricingTitle": "Tarifs",
+    "pricingBody": "L'inscription est gratuite pour les talents comme pour les entreprises. Les frais de service et l'offre Pro seront publiés avant l'ouverture ; ils seront toujours affichés avant tout engagement.",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "agency": {
+        "q": "Kastoo est-il une agence ?",
+        "a": "Non. Kastoo est une marketplace indépendante en libre-service : les marques et les talents collaborent directement, Kastoo fournit les outils et la confiance."
+      },
+      "followers": {
+        "q": "Faut-il une audience pour devenir talent ?",
+        "a": "Non. Aucun minimum d'abonnés n'est requis : nous valorisons les compétences de vente et de présentation."
+      },
+      "platforms": {
+        "q": "Sur quelles plateformes se déroulent les lives ?",
+        "a": "Sur celles que vous utilisez déjà, avec le compte de la marque ou du talent. Kastoo ne diffuse pas les lives."
+      },
+      "where": {
+        "q": "Où Kastoo est-il disponible ?",
+        "a": "Nous démarrons en France, puis nous ouvrirons progressivement en Europe."
+      }
+    },
+    "footerNote": "kastoo. — en préparation."
+  },
+  "errors": {
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "Cette page n'existe pas ou n'est pas accessible.",
+    "genericTitle": "Une erreur est survenue",
+    "genericBody": "Nous n'avons pas pu afficher cette page. Vous pouvez réessayer.",
+    "reference": "Référence : {digest}"
+  }
+}

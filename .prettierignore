@@ -1,0 +1,8 @@
+pnpm-lock.yaml
+.next
+node_modules
+src/db/migrations
+docs/KASTOO_SPEC.md
+coverage
+playwright-report
+test-results

@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+/*
+ * Kastoo semantic design tokens (docs/DESIGN_SYSTEM.md). PROVISIONAL — OD-01.
+ * Components must use semantic tokens only; brand changes happen here.
+ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --background: #ffffff;
+  --background-marketing: #f8f7f3;
+  --foreground: #161616;
+  --muted: #f3f3f1;
+  --muted-foreground: #5e5e5a;
+  --card: #ffffff;
+  --card-foreground: #161616;
+  --popover: #ffffff;
+  --popover-foreground: #161616;
+  --primary: #161616;
+  --primary-foreground: #ffffff;
+  --secondary: #efefec;
+  --secondary-foreground: #161616;
+  --accent: #ddfb72;
+  --accent-foreground: #161616;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --success: #067647;
+  --success-foreground: #ffffff;
+  --warning: #b54708;
+  --warning-foreground: #ffffff;
+  --info: #175cd3;
+  --info-foreground: #ffffff;
+  --border: #e5e5e1;
+  --input: #d6d6d1;
+  --ring: #161616;
+  --ring-halo: #ddfb72;
+  --radius: 0.5rem;
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --background: #0e0e0e;
+  --background-marketing: #121211;
+  --foreground: #f2f2ef;
+  --muted: #1c1c1b;
+  --muted-foreground: #a3a39e;
+  --card: #151515;
+  --card-foreground: #f2f2ef;
+  --popover: #151515;
+  --popover-foreground: #f2f2ef;
+  --primary: #f2f2ef;
+  --primary-foreground: #161616;
+  --secondary: #232322;
+  --secondary-foreground: #f2f2ef;
+  --accent: #ddfb72;
+  --accent-foreground: #161616;
+  --destructive: #f97066;
+  --destructive-foreground: #161616;
+  --success: #47cd89;
+  --success-foreground: #161616;
+  --warning: #fdb022;
+  --warning-foreground: #161616;
+  --info: #84adff;
+  --info-foreground: #161616;
+  --border: #2a2a28;
+  --input: #3a3a37;
+  --ring: #f2f2ef;
+  --ring-halo: #ddfb72;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-marketing: var(--background-marketing);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-halo: var(--ring-halo);
+  --radius-sm: calc(var(--radius) - 0.25rem);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 0.25rem);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --ease-out: var(--ease-out);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--ring-halo);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

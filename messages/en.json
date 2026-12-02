@@ -1,0 +1,104 @@
+{
+  "common": {
+    "skipToContent": "Skip to content",
+    "brandName": "kastoo",
+    "betaBadge": "Private beta in preparation",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "backHome": "Back to home"
+  },
+  "nav": {
+    "primary": "Main navigation",
+    "brands": "Brands",
+    "talents": "Talents",
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "signIn": "Sign in",
+    "signUp": "Create account"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "locale": {
+    "label": "Language",
+    "fr": "Français",
+    "en": "English"
+  },
+  "landing": {
+    "metaTitle": "kastoo. — Where talent meets commerce",
+    "metaDescription": "The B2B marketplace connecting brands with professional live commerce presenters.",
+    "heroEyebrow": "Live commerce marketplace",
+    "heroTitle": "Where talent meets commerce.",
+    "heroLead": "Kastoo connects brands with professional live shopping presenters: recruiting, contracts, scheduling, payment and performance tracking in one place.",
+    "ctaBrand": "I'm hiring talent",
+    "ctaTalent": "I'm a presenter",
+    "loopTitle": "From discovery to payout",
+    "loopLead": "One workflow, without spreadsheets or endless follow-ups.",
+    "loop": {
+      "discover": {
+        "title": "Discover",
+        "body": "Verified profiles with an intro video, languages, specialties and availability."
+      },
+      "recruit": {
+        "title": "Recruit",
+        "body": "Direct invitations, mission listings or suggestions, followed by structured negotiation."
+      },
+      "contract": {
+        "title": "Contract",
+        "body": "Terms, rights and fees shown before any commitment, with immutable versions."
+      },
+      "deliver": {
+        "title": "Prepare and go live",
+        "body": "Shared brief, scripts, products and schedule; the live runs on your own platforms."
+      },
+      "pay": {
+        "title": "Validate and pay",
+        "body": "Validated hours, payment through a regulated payment provider, mutual reviews."
+      }
+    },
+    "brandsTitle": "For brands and agencies",
+    "brandsBody": "Find qualified presenters by your criteria, run missions and collaborations as a team, and track the commercial results of every live.",
+    "talentsTitle": "For talents",
+    "talentsBody": "No audience required: your selling and presenting skills are what count. Build your profile, apply to missions and get paid once your sessions are validated.",
+    "platformsTitle": "Your platforms, not ours",
+    "platformsBody": "Kastoo is not a streaming platform. Lives run on the brand's or the talent's accounts, on the platform of your choice. Results can be entered or imported for every session.",
+    "trustTitle": "Trust first",
+    "trust": {
+      "verified": "Talents approved by our team, companies verified against official French sources.",
+      "private": "Contact details, identity documents and detailed commercial data are never public.",
+      "transparent": "Fees shown before commitment, on both sides."
+    },
+    "pricingTitle": "Pricing",
+    "pricingBody": "Registration is free for talents and companies. Service fees and the Pro plan will be published before launch, and will always be shown before any commitment.",
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "agency": {
+        "q": "Is Kastoo an agency?",
+        "a": "No. Kastoo is an independent self-service marketplace: brands and talents work together directly, and Kastoo provides the tools and the trust."
+      },
+      "followers": {
+        "q": "Do I need an audience to join as a talent?",
+        "a": "No. There is no follower minimum: we value selling and presentation skills."
+      },
+      "platforms": {
+        "q": "Which platforms do the lives run on?",
+        "a": "The ones you already use, on the brand's or the talent's account. Kastoo does not broadcast lives."
+      },
+      "where": {
+        "q": "Where is Kastoo available?",
+        "a": "We are starting in France and will open progressively across Europe."
+      }
+    },
+    "footerNote": "kastoo. — in preparation."
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page doesn't exist or isn't accessible.",
+    "genericTitle": "Something went wrong",
+    "genericBody": "We couldn't display this page. You can try again.",
+    "reference": "Reference: {digest}"
+  }
+}
